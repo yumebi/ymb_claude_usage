@@ -124,7 +124,7 @@ dotnet run
 
 ## 技術スタック
 
-- **言語/フレームワーク**: C# / .NET 10 (`net10.0-windows`) + WPF
+- **言語/フレームワーク**: C# / .NET 11 (`net11.0-windows`) + WPF
 - **トレイアイコン**: Windows Forms の `NotifyIcon`(`UseWindowsForms`併用)
 - **デスクトップ常駐**: Progman/WorkerWトリック(`Native/DesktopPin.cs`、user32.dll P/Invoke)
 - **使用量API**: `GET https://api.anthropic.com/api/oauth/usage`
@@ -157,10 +157,10 @@ dotnet run
 > Windows SmartScreenが「不明な発行元」として警告を表示する場合があります。
 > 「詳細情報」→「実行」で続行できます。
 
-> **.NET 10 Desktop Runtime が必要です**: 配布サイズと常駐メモリを抑えるため、フレームワーク依存
+> **.NET 11 Desktop Runtime が必要です**: 配布サイズと常駐メモリを抑えるため、フレームワーク依存
 > ビルド(ランタイム非同梱)で配布しています。未インストールの場合は初回起動時に自動でインストーラーへ
 > 誘導するダイアログが表示されます(.NET Runtime の標準挙動)。事前に入れておきたい場合は
-> [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) を
+> [.NET 11 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/11.0) を
 > インストールしてください。
 >
 > **旧バージョンからの更新で「.NET をインストールしてください」ダイアログが出る場合**: v1.0.4以前から

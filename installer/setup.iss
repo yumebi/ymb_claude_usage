@@ -7,7 +7,7 @@
   #define MyAppVersion "1.0.0"
 #endif
 #ifndef MyPublishDir
-  #define MyPublishDir "..\src\ClaudeUsage.App\bin\Release\net10.0-windows\win-x64\publish"
+  #define MyPublishDir "..\src\ClaudeUsage.App\bin\Release\net11.0-windows\win-x64\publish"
 #endif
 #ifndef MyOutputDir
   #define MyOutputDir "..\dist"
